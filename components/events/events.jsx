@@ -17,11 +17,16 @@ export default function Events() {
           {eventsData.map((event) => (
             <div 
               key={event.id} 
-              className="bg-white border border-light-green rounded-lg p-6 hover:shadow-lg transition"
+              className="bg-cream2 border border-light-green rounded-lg p-6 hover:shadow-lg transition"
             >
-              <h3 className="text-xl font-bold text-blue mb-2">
+              <a 
+                href={event.event_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xl font-bold text-blue mb-2 hover:underline block"
+              >
                 {event.title}
-              </h3>
+              </a>
               <p className="text-light-blue text-sm">
                 📅 {formatDate(event.start)}
               </p>
