@@ -1,37 +1,59 @@
+import { useState } from "react";
 import Navbar from "@/components/Navbar";
-import eventsData from "@/testing/khoury_events.json";
+import KhouryEvents from "./KhouryEvents";
+import CareerEvents from "./CareerEvents";
+import GeneralEvents from "./GeneralEvents";
 
 export default function Events() {
-  const formatDate = (dateString) => {
-    const options = { month: 'short', day: 'numeric', year: 'numeric' };
-    return new Date(dateString).toLocaleDateString('en-US', options);
-  };
+  const [activeTab, setActiveTab] = useState("khoury");
 
   return (
     <div className="min-h-screen bg-cream">
       <Navbar />
       <div className="max-w-7xl mx-auto px-8 py-12">
-        <h1 className="text-4xl font-bold text-red mb-8">Khoury Events</h1>
+        <h1 className="text-4xl font-bold text-red mb-8">Events</h1>
         
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {eventsData.map((event) => (
-            <div 
-              key={event.id} 
-              className="bg-cream2 border border-light-green rounded-lg p-6 hover:shadow-lg transition"
-            >
-              <a 
-                href={event.event_url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xl font-bold text-blue mb-2 hover:underline block"
-              >
-                {event.title}
-              </a>
-              <p className="text-light-blue text-sm">
-                📅 {formatDate(event.start)}
-              </p>
-            </div>
-          ))}
+        {/* Tab Navigation */}
+        <div className="flex gap-4 mb-8 border-b border-light-green">
+          <button
+            onClick={() => setActiveTab("khoury")}
+            className={`px-6 py-3 font-semibold transition ${
+              activeTab === "khoury"
+                ? "text-red border-b-4 border-red"
+                : "text-light-blue hover:text-blue"
+            }`}
+          >
+            Khoury Events
+          </button>
+          
+          <button
+            onClick={() => setActiveTab("career")}
+            className={`px-6 py-3 font-semibold transition ${
+              activeTab === "career"
+                ? "text-red border-b-4 border-red"
+                : "text-light-blue hover:text-blue"
+            }`}
+          >
+            Career Events
+          </button>
+          
+          <button
+            onClick={() => setActiveTab("general")}
+            className={`px-6 py-3 font-semibold transition ${
+              activeTab === "general"
+                ? "text-red border-b-4 border-red"
+                : "text-light-blue hover:text-blue"
+            }`}
+          >
+            General Events
+          </button>
+        </div>
+
+        {/* Tab Content */}
+        <div>
+          {activeTab === "khoury" && <KhouryEvents />}
+          {activeTab === "career" && <CareerEvents />}
+          {activeTab === "general" && <GeneralEvents />}
         </div>
       </div>
     </div>
