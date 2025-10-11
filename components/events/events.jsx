@@ -1,14 +1,32 @@
 import Navbar from "@/components/Navbar";
+import eventsData from "@/testing/khoury_events.json";
 
 export default function Events() {
+  const formatDate = (dateString) => {
+    const options = { month: 'short', day: 'numeric', year: 'numeric' };
+    return new Date(dateString).toLocaleDateString('en-US', options);
+  };
+
   return (
     <div className="min-h-screen bg-cream">
       <Navbar />
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <h1 className="text-3xl font-bold text-blue mb-6">Events</h1>
-        <div className="bg-white rounded-lg shadow p-6">
-          <p className="text-gray-600">Events list will go here</p>
-          {/* Add your events list component */}
+      <div className="max-w-7xl mx-auto px-8 py-12">
+        <h1 className="text-4xl font-bold text-red mb-8">Khoury Events</h1>
+        
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {eventsData.map((event) => (
+            <div 
+              key={event.id} 
+              className="bg-white border border-light-green rounded-lg p-6 hover:shadow-lg transition"
+            >
+              <h3 className="text-xl font-bold text-blue mb-2">
+                {event.title}
+              </h3>
+              <p className="text-light-blue text-sm">
+                📅 {formatDate(event.start)}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </div>
