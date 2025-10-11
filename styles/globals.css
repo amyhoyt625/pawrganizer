@@ -3,11 +3,12 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  --red: #F13C20;
+  --red: #c92107;
   --blue: #4F64AC;
-  --light-blue: #C5CBE3;
+  --light-blue: #97a3d1;
   --yellow: #D79922;
   --cream: #F5F2E7;
+  --cream2:rgb(244, 243, 238)7;
   --green: #18713A;
   --light-green: #9C9844;
 }
@@ -20,6 +21,7 @@
   --color-light-blue: var(--light-blue);
   --color-yellow: var(--yellow);
   --color-cream: var(--cream);
+  --color-cream2: var(--cream2);
   --color-green: var(--green);
   --color-light-green: var(--light-green);
   --font-sans: var(--font-geist-sans);
