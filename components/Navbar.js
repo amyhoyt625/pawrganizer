@@ -28,7 +28,7 @@ export default function Navbar() {
               href="/"
               className="text-2xl font-bold hover:text-gray-200 transition"
             >
-              🐾 Pawganizer
+              🐾 Pawrganizer
             </Link>
           </div>
 
