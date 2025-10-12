@@ -8,6 +8,21 @@ export default NextAuth({
     GoogleProvider({
       clientId: process.env.GOOGLE_CLIENT_ID,
       clientSecret: process.env.GOOGLE_CLIENT_SECRET,
+      // ADD THIS: Request calendar permissions
+      authorization: {
+        params: {
+          prompt: "consent",
+          access_type: "offline",
+          response_type: "code",
+          scope: [
+            "openid",
+            "email",
+            "profile",
+            "https://www.googleapis.com/auth/calendar.readonly",
+            "https://www.googleapis.com/auth/calendar.events",
+          ].join(" "),
+        },
+      },
     }),
   ],
 
@@ -63,6 +78,10 @@ export default NextAuth({
         }
       }
 
+      // ADD THIS: Pass the access token to the session
+      session.accessToken = token.accessToken;
+      session.error = token.error;
+
       return session;
     },
 
@@ -74,9 +93,20 @@ export default NextAuth({
         token.name = user.name;
         token.picture = user.image;
         token.googleId = profile.sub;
+
+        // ADD THIS: Store access token and refresh token
+        token.accessToken = account.access_token;
+        token.refreshToken = account.refresh_token;
+        token.accessTokenExpires = account.expires_at * 1000;
       }
 
-      return token;
+      // ADD THIS: Return token if not expired
+      if (Date.now() < token.accessTokenExpires) {
+        return token;
+      }
+
+      // ADD THIS: Try to refresh expired token
+      return await refreshAccessToken(token);
     },
   },
 
@@ -92,3 +122,43 @@ export default NextAuth({
 
   secret: process.env.NEXTAUTH_SECRET,
 });
+
+// ADD THIS FUNCTION: To refresh expired tokens
+async function refreshAccessToken(token) {
+  try {
+    const url =
+      "https://oauth2.googleapis.com/token?" +
+      new URLSearchParams({
+        client_id: process.env.GOOGLE_CLIENT_ID,
+        client_secret: process.env.GOOGLE_CLIENT_SECRET,
+        grant_type: "refresh_token",
+        refresh_token: token.refreshToken,
+      });
+
+    const response = await fetch(url, {
+      headers: {
+        "Content-Type": "application/x-www-form-urlencoded",
+      },
+      method: "POST",
+    });
+
+    const refreshedTokens = await response.json();
+
+    if (!response.ok) {
+      throw refreshedTokens;
+    }
+
+    return {
+      ...token,
+      accessToken: refreshedTokens.access_token,
+      accessTokenExpires: Date.now() + refreshedTokens.expires_in * 1000,
+      refreshToken: refreshedTokens.refresh_token ?? token.refreshToken,
+    };
+  } catch (error) {
+    console.error("Error refreshing access token", error);
+    return {
+      ...token,
+      error: "RefreshAccessTokenError",
+    };
+  }
+}
