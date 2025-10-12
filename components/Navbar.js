@@ -59,13 +59,6 @@ export default function Navbar() {
                 </Link>
 
                 <Link
-                  href="/favorites"
-                  className="hover:text-gray-200 transition font-medium"
-                >
-                  Favorites
-                </Link>
-
-                <Link
                   href="/chatbot"
                   className="hover:text-gray-200 transition font-medium"
                 >
