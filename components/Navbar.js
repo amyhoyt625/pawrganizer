@@ -1,8 +1,5 @@
-// ===========================================
-// FILE: components/Navbar.js
-// ===========================================
-
 import Link from "next/link";
+import Image from "next/image";
 import { useSession, signOut } from "next-auth/react";
 import { useRouter } from "next/router";
 
@@ -26,9 +23,16 @@ export default function Navbar() {
           <div className="flex-shrink-0">
             <Link
               href="/"
-              className="text-2xl font-bold hover:text-gray-200 transition"
+              className="flex items-center gap-2 text-2xl font-bold hover:text-gray-200 transition"
             >
-              🐾 Pawrganizer
+              <Image
+                src="/logo.svg"
+                alt="Pawrganizer Logo"
+                width={32}
+                height={32}
+                className="object-contain"
+              />
+              Pawrganizer
             </Link>
           </div>
 
@@ -56,13 +60,6 @@ export default function Navbar() {
                   className="hover:text-gray-200 transition font-medium"
                 >
                   Calendar
-                </Link>
-
-                <Link
-                  href="/favorites"
-                  className="hover:text-gray-200 transition font-medium"
-                >
-                  Favorites
                 </Link>
 
                 <Link
