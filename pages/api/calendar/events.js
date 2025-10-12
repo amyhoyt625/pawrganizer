@@ -6,17 +6,29 @@ export default async function handler(req, res) {
   }
 
   try {
-    // Get the session with the access token
-    const session = await getSession({ req });
+    // Try to get token from Authorization header first
+    let accessToken = null;
+    const authHeader = req.headers.authorization;
 
-    if (!session || !session.accessToken) {
-      return res.status(401).json({ error: "Unauthorized" });
+    if (authHeader && authHeader.startsWith("Bearer ")) {
+      accessToken = authHeader.substring(7);
+    } else {
+      // Fallback to session
+      const session = await getSession({ req });
+      accessToken = session?.accessToken;
     }
 
-    // Set up date range for events (next 30 days)
+    if (!accessToken) {
+      return res.status(401).json({ error: "Unauthorized - No access token" });
+    }
+
+    // Get days parameter from query (default 30 days)
+    const days = parseInt(req.query.days) || 30;
+
+    // Set up date range for events
     const timeMin = new Date().toISOString();
     const timeMax = new Date();
-    timeMax.setDate(timeMax.getDate() + 30);
+    timeMax.setDate(timeMax.getDate() + days);
 
     // Fetch events from Google Calendar API
     const calendarResponse = await fetch(
@@ -26,11 +38,11 @@ export default async function handler(req, res) {
           timeMax: timeMax.toISOString(),
           singleEvents: "true",
           orderBy: "startTime",
-          maxResults: "20",
+          maxResults: "250", // Increase to get more events for duplicate checking
         }),
       {
         headers: {
-          Authorization: `Bearer ${session.accessToken}`,
+          Authorization: `Bearer ${accessToken}`,
           "Content-Type": "application/json",
         },
       }
