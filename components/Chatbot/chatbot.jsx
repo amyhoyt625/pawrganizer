@@ -1,16 +1,17 @@
-// components/chatbot/Chatbot.js
+import Navbar from "@/components/Navbar";
+
 export default function Chatbot() {
-    return (
-      <div style={{ width: '100%', height: '100vh' }}>
+  return (
+    <div className="min-h-screen bg-cream">
+      <Navbar />
+      
+      <div className="w-full" style={{ height: 'calc(100vh - 64px)' }}>
         <iframe
           src="/chatbot.html"
-          style={{
-            width: '100%',
-            height: '100%',
-            border: 'none'
-          }}
+          className="w-full h-full border-none"
           title="AI Chatbot"
         />
       </div>
-    );
-  }
+    </div>
+  );
+}
