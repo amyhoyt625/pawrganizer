@@ -29,6 +29,10 @@ export default function Events() {
               <p className="text-light-blue text-sm">
                 📅 {formatDate(event.start)}
               </p>
+              <p className="text-light-blue text-sm">
+                ⏰ {new Date(event.start).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} - {
+                new Date(event.end).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}
+              </p>
             </div>
           ))}
         </div>
