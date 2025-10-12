@@ -7,8 +7,23 @@ export default function Calendar() {
   const [calendarUrl, setCalendarUrl] = useState("");
   const [loading, setLoading] = useState(true);
   const [events, setEvents] = useState([]);
+  const [showAddEvent, setShowAddEvent] = useState(false);
+  const [eventForm, setEventForm] = useState({
+    summary: "",
+    description: "",
+    location: "",
+    startDate: "",
+    startTime: "",
+    endDate: "",
+    endTime: "",
+  });
+  const [addingEvent, setAddingEvent] = useState(false);
 
   useEffect(() => {
+    // Debug: Check what's in the session
+    console.log("Session data:", session);
+    console.log("Access token present:", !!session?.accessToken);
+
     if (session?.accessToken) {
       // Set up the embedded calendar URL
       // Using the user's email from session to create the embed URL
@@ -40,7 +55,11 @@ export default function Calendar() {
 
   const fetchCalendarEvents = async () => {
     try {
-      const response = await fetch("/api/calendar/events");
+      const response = await fetch("/api/calendar/events", {
+        headers: {
+          Authorization: `Bearer ${session?.accessToken}`, // Add auth header
+        },
+      });
       if (response.ok) {
         const data = await response.json();
         setEvents(data.items || []);
@@ -49,6 +68,71 @@ export default function Calendar() {
       console.error("Error fetching calendar events:", error);
     } finally {
       setLoading(false);
+    }
+  };
+
+  const handleAddEvent = async (e) => {
+    e.preventDefault();
+    setAddingEvent(true);
+
+    try {
+      const eventData = {
+        summary: eventForm.summary,
+        description: eventForm.description,
+        location: eventForm.location,
+        start: {
+          dateTime: `${eventForm.startDate}T${eventForm.startTime}:00`,
+          timeZone: "America/New_York",
+        },
+        end: {
+          dateTime: `${eventForm.endDate}T${eventForm.endTime}:00`,
+          timeZone: "America/New_York",
+        },
+      };
+
+      const response = await fetch("/api/calendar/add-event", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${session.accessToken}`, // Pass token in header
+        },
+        body: JSON.stringify(eventData),
+      });
+
+      if (response.ok) {
+        // Reset form and close modal
+        setEventForm({
+          summary: "",
+          description: "",
+          location: "",
+          startDate: "",
+          startTime: "",
+          endDate: "",
+          endTime: "",
+        });
+        setShowAddEvent(false);
+
+        // Refresh calendar and events
+        fetchCalendarEvents();
+
+        // Reload the embedded calendar
+        const iframe = document.querySelector(
+          'iframe[title="Google Calendar"]'
+        );
+        if (iframe) {
+          iframe.src = iframe.src;
+        }
+
+        alert("Event added successfully!");
+      } else {
+        const error = await response.json();
+        alert(`Failed to add event: ${error.error}`);
+      }
+    } catch (error) {
+      console.error("Error adding event:", error);
+      alert("Failed to add event");
+    } finally {
+      setAddingEvent(false);
     }
   };
 
@@ -85,7 +169,15 @@ export default function Calendar() {
       <Navbar />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="mb-6">
-          <h1 className="text-3xl font-bold text-blue mb-2">My Calendar</h1>
+          <div className="flex justify-between items-center mb-2">
+            <h1 className="text-3xl font-bold text-blue">My Calendar</h1>
+            <button
+              onClick={() => setShowAddEvent(true)}
+              className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg transition duration-200"
+            >
+              + Add Event
+            </button>
+          </div>
           <p className="text-gray-600">
             View and manage your Google Calendar events
           </p>
@@ -134,6 +226,162 @@ export default function Calendar() {
                   )}
                 </div>
               ))}
+            </div>
+          </div>
+        )}
+
+        {/* Add Event Modal */}
+        {showAddEvent && (
+          <div className="fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full z-50">
+            <div className="relative top-20 mx-auto p-5 border w-full max-w-md shadow-lg rounded-md bg-white">
+              <div className="flex justify-between items-center mb-4">
+                <h3 className="text-lg font-bold text-gray-900">
+                  Add New Event
+                </h3>
+                <button
+                  onClick={() => setShowAddEvent(false)}
+                  className="text-gray-400 hover:text-gray-500"
+                >
+                  <span className="text-2xl">&times;</span>
+                </button>
+              </div>
+
+              <form onSubmit={handleAddEvent}>
+                <div className="mb-4">
+                  <label className="block text-gray-700 text-sm font-bold mb-2">
+                    Event Title *
+                  </label>
+                  <input
+                    type="text"
+                    required
+                    value={eventForm.summary}
+                    onChange={(e) =>
+                      setEventForm({ ...eventForm, summary: e.target.value })
+                    }
+                    className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                    placeholder="e.g., Team Meeting"
+                  />
+                </div>
+
+                <div className="mb-4">
+                  <label className="block text-gray-700 text-sm font-bold mb-2">
+                    Description
+                  </label>
+                  <textarea
+                    value={eventForm.description}
+                    onChange={(e) =>
+                      setEventForm({
+                        ...eventForm,
+                        description: e.target.value,
+                      })
+                    }
+                    className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                    rows="3"
+                    placeholder="Event details..."
+                  />
+                </div>
+
+                <div className="mb-4">
+                  <label className="block text-gray-700 text-sm font-bold mb-2">
+                    Location
+                  </label>
+                  <input
+                    type="text"
+                    value={eventForm.location}
+                    onChange={(e) =>
+                      setEventForm({ ...eventForm, location: e.target.value })
+                    }
+                    className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                    placeholder="e.g., Room 101 or Online"
+                  />
+                </div>
+
+                <div className="grid grid-cols-2 gap-4 mb-4">
+                  <div>
+                    <label className="block text-gray-700 text-sm font-bold mb-2">
+                      Start Date *
+                    </label>
+                    <input
+                      type="date"
+                      required
+                      value={eventForm.startDate}
+                      onChange={(e) =>
+                        setEventForm({
+                          ...eventForm,
+                          startDate: e.target.value,
+                          endDate: e.target.value, // Auto-set end date
+                        })
+                      }
+                      className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-gray-700 text-sm font-bold mb-2">
+                      Start Time *
+                    </label>
+                    <input
+                      type="time"
+                      required
+                      value={eventForm.startTime}
+                      onChange={(e) =>
+                        setEventForm({
+                          ...eventForm,
+                          startTime: e.target.value,
+                        })
+                      }
+                      className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                    />
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-2 gap-4 mb-4">
+                  <div>
+                    <label className="block text-gray-700 text-sm font-bold mb-2">
+                      End Date *
+                    </label>
+                    <input
+                      type="date"
+                      required
+                      value={eventForm.endDate}
+                      onChange={(e) =>
+                        setEventForm({ ...eventForm, endDate: e.target.value })
+                      }
+                      className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-gray-700 text-sm font-bold mb-2">
+                      End Time *
+                    </label>
+                    <input
+                      type="time"
+                      required
+                      value={eventForm.endTime}
+                      onChange={(e) =>
+                        setEventForm({ ...eventForm, endTime: e.target.value })
+                      }
+                      className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                    />
+                  </div>
+                </div>
+
+                <div className="flex justify-end gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setShowAddEvent(false)}
+                    className="bg-gray-300 hover:bg-gray-400 text-black font-bold py-2 px-4 rounded"
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="submit"
+                    disabled={addingEvent}
+                    className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded disabled:opacity-50"
+                  >
+                    {addingEvent ? "Adding..." : "Add Event"}
+                  </button>
+                </div>
+              </form>
             </div>
           </div>
         )}
