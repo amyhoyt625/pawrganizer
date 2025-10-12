@@ -20,7 +20,7 @@ export default function HomePage() {
       <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-[calc(100vh-64px)] p-8 pb-20 gap-16 sm:p-20">
         <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
           <h1 className="text-5xl font-bold text-red">
-            Welcome to Pawrganizer
+            Welcome to Pawrganizer 🐾
           </h1>
           <p className="text-lg text-light-blue max-w-2xl">
             Consolidate your all your Northeastern events in one place.
