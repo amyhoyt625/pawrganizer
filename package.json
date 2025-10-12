@@ -5,7 +5,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "python": "cd testing && python app.py",
+    "dev-all": "concurrently \"npm run dev\" \"npm run python\"",
+    "setup-python": "pip install -r requirements.txt"
   },
   "dependencies": {
     "@auth/mongodb-adapter": "^3.11.0",
@@ -19,10 +22,13 @@
     "passport": "^0.7.0",
     "passport-google-oauth20": "^2.0.0",
     "react": "^19.1.0",
-    "react-dom": "19.1.0"
+    "react-dom": "19.1.0",
+    "cors": "^2.8.5",
+    "axios": "^1.6.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4"
+    "tailwindcss": "^4",
+    "concurrently": "^8.2.2"
   }
 }
