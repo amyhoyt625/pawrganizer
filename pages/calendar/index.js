@@ -1,5 +1,5 @@
 import Calendar from "@/components/calendar/Calendar";
 
-export default function Home() {
+export default function CalendarPage() {
   return <Calendar />;
 }
