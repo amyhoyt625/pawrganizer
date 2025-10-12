@@ -1,0 +1,780 @@
+{
+  "personal_info": {
+    "name": "Alex Johnson",
+    "student_id": "STU12345",
+    "email": "alex.johnson@university.edu",
+    "major": "Computer Science",
+    "year": "Junior"
+  },
+  
+  "classes": [
+    {
+      "name": "Data Structures and Algorithms",
+      "code": "CS301",
+      "sessions": [
+        {
+          "date": "2025-10-13",
+          "day": "Monday",
+          "time": "09:00-10:30",
+          "location": "Engineering Building, Room 205"
+        },
+        {
+          "date": "2025-10-15",
+          "day": "Wednesday",
+          "time": "09:00-10:30",
+          "location": "Engineering Building, Room 205"
+        },
+        {
+          "date": "2025-10-17",
+          "day": "Friday",
+          "time": "09:00-10:30",
+          "location": "Engineering Building, Room 205"
+        },
+        {
+          "date": "2025-10-20",
+          "day": "Monday",
+          "time": "09:00-10:30",
+          "location": "Engineering Building, Room 205"
+        },
+        {
+          "date": "2025-10-22",
+          "day": "Wednesday",
+          "time": "09:00-10:30",
+          "location": "Engineering Building, Room 205"
+        },
+        {
+          "date": "2025-10-24",
+          "day": "Friday",
+          "time": "09:00-10:30",
+          "location": "Engineering Building, Room 205"
+        }
+      ],
+      "instructor": "Dr. Sarah Smith",
+      "credits": 4
+    },
+    {
+      "name": "Database Systems",
+      "code": "CS402",
+      "sessions": [
+        {
+          "date": "2025-10-14",
+          "day": "Tuesday",
+          "time": "14:00-15:30",
+          "location": "Computer Science Building, Room 310"
+        },
+        {
+          "date": "2025-10-16",
+          "day": "Thursday",
+          "time": "14:00-15:30",
+          "location": "Computer Science Building, Room 310"
+        },
+        {
+          "date": "2025-10-21",
+          "day": "Tuesday",
+          "time": "14:00-15:30",
+          "location": "Computer Science Building, Room 310"
+        },
+        {
+          "date": "2025-10-23",
+          "day": "Thursday",
+          "time": "14:00-15:30",
+          "location": "Computer Science Building, Room 310"
+        }
+      ],
+      "instructor": "Prof. Michael Johnson",
+      "credits": 3
+    },
+    {
+      "name": "Software Engineering",
+      "code": "CS350",
+      "sessions": [
+        {
+          "date": "2025-10-13",
+          "day": "Monday",
+          "time": "13:00-14:30",
+          "location": "Engineering Building, Room 401"
+        },
+        {
+          "date": "2025-10-15",
+          "day": "Wednesday",
+          "time": "13:00-14:30",
+          "location": "Engineering Building, Room 401"
+        },
+        {
+          "date": "2025-10-20",
+          "day": "Monday",
+          "time": "13:00-14:30",
+          "location": "Engineering Building, Room 401"
+        },
+        {
+          "date": "2025-10-22",
+          "day": "Wednesday",
+          "time": "13:00-14:30",
+          "location": "Engineering Building, Room 401"
+        }
+      ],
+      "instructor": "Dr. Emily Chen",
+      "credits": 3
+    },
+    {
+      "name": "Machine Learning",
+      "code": "CS450",
+      "sessions": [
+        {
+          "date": "2025-10-14",
+          "day": "Tuesday",
+          "time": "10:00-11:30",
+          "location": "AI Lab, Room 150"
+        },
+        {
+          "date": "2025-10-16",
+          "day": "Thursday",
+          "time": "10:00-11:30",
+          "location": "AI Lab, Room 150"
+        },
+        {
+          "date": "2025-10-21",
+          "day": "Tuesday",
+          "time": "10:00-11:30",
+          "location": "AI Lab, Room 150"
+        },
+        {
+          "date": "2025-10-23",
+          "day": "Thursday",
+          "time": "10:00-11:30",
+          "location": "AI Lab, Room 150"
+        }
+      ],
+      "instructor": "Prof. David Martinez",
+      "credits": 4
+    },
+    {
+      "name": "Computer Networks",
+      "code": "CS380",
+      "sessions": [
+        {
+          "date": "2025-10-17",
+          "day": "Friday",
+          "time": "14:00-17:00",
+          "location": "Network Lab, Room 220"
+        },
+        {
+          "date": "2025-10-24",
+          "day": "Friday",
+          "time": "14:00-17:00",
+          "location": "Network Lab, Room 220"
+        }
+      ],
+      "instructor": "Dr. Lisa Wong",
+      "credits": 3
+    }
+  ],
+
+  "assignments": [
+    {
+      "title": "Lab Report 3 - Sorting Algorithms",
+      "course": "Data Structures and Algorithms",
+      "due_date": "2025-10-12",
+      "due_time": "17:00",
+      "description": "Performance analysis comparing QuickSort, MergeSort, and HeapSort with different data sizes.",
+      "priority": "high",
+      "estimated_hours": 4,
+      "status": "not_started",
+      "progress": 0
+    },
+    {
+      "title": "Assignment 1 - Binary Search Trees",
+      "course": "Data Structures and Algorithms",
+      "due_date": "2025-10-13",
+      "due_time": "23:59",
+      "description": "Implement AVL tree with insertion, deletion, and rotation operations. Include unit tests.",
+      "priority": "high",
+      "estimated_hours": 8,
+      "status": "in_progress",
+      "progress": 60
+    },
+    {
+      "title": "Code Review - Team Project",
+      "course": "Software Engineering",
+      "due_date": "2025-10-14",
+      "due_time": "18:00",
+      "description": "Review team members' pull requests and provide constructive feedback on code quality.",
+      "priority": "medium",
+      "estimated_hours": 3,
+      "status": "not_started",
+      "progress": 0
+    },
+    {
+      "title": "ML Homework 2 - Neural Networks",
+      "course": "Machine Learning",
+      "due_date": "2025-10-16",
+      "due_time": "23:59",
+      "description": "Build and train a neural network for image classification using PyTorch. Achieve 85% accuracy on test set.",
+      "priority": "high",
+      "estimated_hours": 15,
+      "status": "in_progress",
+      "progress": 25
+    },
+    {
+      "title": "Database Design Project - Phase 2",
+      "course": "Database Systems",
+      "due_date": "2025-10-18",
+      "due_time": "23:59",
+      "description": "Design and implement a normalized relational database for an e-commerce system. Include ER diagram and SQL schema.",
+      "priority": "high",
+      "estimated_hours": 12,
+      "status": "in_progress",
+      "progress": 30
+    },
+    {
+      "title": "Software Requirements Document",
+      "course": "Software Engineering",
+      "due_date": "2025-10-20",
+      "due_time": "23:59",
+      "description": "Create comprehensive SRS document for team project including use cases, user stories, and acceptance criteria.",
+      "priority": "medium",
+      "estimated_hours": 10,
+      "status": "not_started",
+      "progress": 0
+    },
+    {
+      "title": "Midterm Study Guide",
+      "course": "Database Systems",
+      "due_date": "2025-10-22",
+      "due_time": "08:00",
+      "description": "Prepare for midterm exam covering SQL, normalization, indexing, and query optimization.",
+      "priority": "high",
+      "estimated_hours": 8,
+      "status": "not_started",
+      "progress": 0
+    },
+    {
+      "title": "Network Protocol Analysis",
+      "course": "Computer Networks",
+      "due_date": "2025-10-25",
+      "due_time": "23:59",
+      "description": "Use Wireshark to capture and analyze TCP/IP traffic. Write detailed report on findings.",
+      "priority": "medium",
+      "estimated_hours": 6,
+      "status": "not_started",
+      "progress": 0
+    }
+  ],
+
+  "office_hours": [
+    {
+      "instructor": "Dr. Sarah Smith",
+      "course": "Data Structures and Algorithms",
+      "sessions": [
+        {
+          "date": "2025-10-14",
+          "day": "Tuesday",
+          "time": "15:00-16:30",
+          "location": "Engineering Building, Office 402"
+        },
+        {
+          "date": "2025-10-16",
+          "day": "Thursday",
+          "time": "15:00-16:30",
+          "location": "Engineering Building, Office 402"
+        },
+        {
+          "date": "2025-10-21",
+          "day": "Tuesday",
+          "time": "15:00-16:30",
+          "location": "Engineering Building, Office 402"
+        },
+        {
+          "date": "2025-10-23",
+          "day": "Thursday",
+          "time": "15:00-16:30",
+          "location": "Engineering Building, Office 402"
+        }
+      ],
+      "notes": "Best to come with specific questions. Can discuss assignment approaches."
+    },
+    {
+      "instructor": "Prof. Michael Johnson",
+      "course": "Database Systems",
+      "sessions": [
+        {
+          "date": "2025-10-15",
+          "day": "Wednesday",
+          "time": "13:00-14:30",
+          "location": "CS Building, Office 515"
+        },
+        {
+          "date": "2025-10-17",
+          "day": "Friday",
+          "time": "13:00-14:30",
+          "location": "CS Building, Office 515"
+        },
+        {
+          "date": "2025-10-22",
+          "day": "Wednesday",
+          "time": "13:00-14:30",
+          "location": "CS Building, Office 515"
+        },
+        {
+          "date": "2025-10-24",
+          "day": "Friday",
+          "time": "13:00-14:30",
+          "location": "CS Building, Office 515"
+        }
+      ],
+      "notes": "Very helpful with SQL queries and database design. Usually not crowded on Fridays."
+    },
+    {
+      "instructor": "Dr. Emily Chen",
+      "course": "Software Engineering",
+      "sessions": [
+        {
+          "date": "2025-10-13",
+          "day": "Monday",
+          "time": "11:00-12:00",
+          "location": "Engineering Building, Office 308"
+        },
+        {
+          "date": "2025-10-15",
+          "day": "Wednesday",
+          "time": "11:00-12:00",
+          "location": "Engineering Building, Office 308"
+        },
+        {
+          "date": "2025-10-20",
+          "day": "Monday",
+          "time": "11:00-12:00",
+          "location": "Engineering Building, Office 308"
+        },
+        {
+          "date": "2025-10-22",
+          "day": "Wednesday",
+          "time": "11:00-12:00",
+          "location": "Engineering Building, Office 308"
+        }
+      ],
+      "notes": "Great for discussing project requirements and team issues."
+    },
+    {
+      "instructor": "Prof. David Martinez",
+      "course": "Machine Learning",
+      "sessions": [
+        {
+          "date": "2025-10-14",
+          "day": "Tuesday",
+          "time": "16:00-18:00",
+          "location": "AI Lab, Office 155"
+        },
+        {
+          "date": "2025-10-21",
+          "day": "Tuesday",
+          "time": "16:00-18:00",
+          "location": "AI Lab, Office 155"
+        }
+      ],
+      "notes": "Highly recommended for ML homework. Bring your laptop. Can get crowded."
+    },
+    {
+      "instructor": "Dr. Lisa Wong",
+      "course": "Computer Networks",
+      "sessions": [
+        {
+          "date": "2025-10-16",
+          "day": "Thursday",
+          "time": "15:00-16:30",
+          "location": "Network Lab, Office 225"
+        },
+        {
+          "date": "2025-10-23",
+          "day": "Thursday",
+          "time": "15:00-16:30",
+          "location": "Network Lab, Office 225"
+        }
+      ],
+      "notes": "Can help with Wireshark and protocol analysis. Schedule ahead for project help."
+    }
+  ],
+
+  "ta_hours": [
+    {
+      "ta_name": "John Davis",
+      "course": "Data Structures and Algorithms",
+      "sessions": [
+        {
+          "date": "2025-10-13",
+          "day": "Monday",
+          "time": "16:00-18:00",
+          "location": "CS Building, TA Room 101"
+        },
+        {
+          "date": "2025-10-15",
+          "day": "Wednesday",
+          "time": "16:00-18:00",
+          "location": "CS Building, TA Room 101"
+        },
+        {
+          "date": "2025-10-20",
+          "day": "Monday",
+          "time": "16:00-18:00",
+          "location": "CS Building, TA Room 101"
+        },
+        {
+          "date": "2025-10-22",
+          "day": "Wednesday",
+          "time": "16:00-18:00",
+          "location": "CS Building, TA Room 101"
+        }
+      ],
+      "contact": "john.davis@university.edu",
+      "specialties": ["Tree algorithms", "Recursion", "Dynamic Programming"]
+    },
+    {
+      "ta_name": "Maria Garcia",
+      "course": "Data Structures and Algorithms",
+      "sessions": [
+        {
+          "date": "2025-10-17",
+          "day": "Friday",
+          "time": "14:00-17:00",
+          "location": "CS Building, TA Room 101"
+        },
+        {
+          "date": "2025-10-24",
+          "day": "Friday",
+          "time": "14:00-17:00",
+          "location": "CS Building, TA Room 101"
+        }
+      ],
+      "contact": "maria.garcia@university.edu",
+      "specialties": ["Graph algorithms", "Sorting", "Hash tables"]
+    },
+    {
+      "ta_name": "Kevin Lee",
+      "course": "Database Systems",
+      "sessions": [
+        {
+          "date": "2025-10-13",
+          "day": "Monday",
+          "time": "17:00-19:00",
+          "location": "CS Building, TA Room 102"
+        },
+        {
+          "date": "2025-10-16",
+          "day": "Thursday",
+          "time": "17:00-19:00",
+          "location": "CS Building, TA Room 102"
+        },
+        {
+          "date": "2025-10-20",
+          "day": "Monday",
+          "time": "17:00-19:00",
+          "location": "CS Building, TA Room 102"
+        },
+        {
+          "date": "2025-10-23",
+          "day": "Thursday",
+          "time": "17:00-19:00",
+          "location": "CS Building, TA Room 102"
+        }
+      ],
+      "contact": "kevin.lee@university.edu",
+      "specialties": ["SQL queries", "Database design", "Indexing"]
+    },
+    {
+      "ta_name": "Priya Patel",
+      "course": "Machine Learning",
+      "sessions": [
+        {
+          "date": "2025-10-15",
+          "day": "Wednesday",
+          "time": "15:00-17:00",
+          "location": "AI Lab, TA Room 160"
+        },
+        {
+          "date": "2025-10-17",
+          "day": "Friday",
+          "time": "15:00-17:00",
+          "location": "AI Lab, TA Room 160"
+        },
+        {
+          "date": "2025-10-22",
+          "day": "Wednesday",
+          "time": "15:00-17:00",
+          "location": "AI Lab, TA Room 160"
+        },
+        {
+          "date": "2025-10-24",
+          "day": "Friday",
+          "time": "15:00-17:00",
+          "location": "AI Lab, TA Room 160"
+        }
+      ],
+      "contact": "priya.patel@university.edu",
+      "specialties": ["PyTorch", "Neural networks", "Data preprocessing"]
+    },
+    {
+      "ta_name": "James Wilson",
+      "course": "Software Engineering",
+      "sessions": [
+        {
+          "date": "2025-10-14",
+          "day": "Tuesday",
+          "time": "16:00-18:00",
+          "location": "Engineering Building, TA Room 405"
+        },
+        {
+          "date": "2025-10-21",
+          "day": "Tuesday",
+          "time": "16:00-18:00",
+          "location": "Engineering Building, TA Room 405"
+        }
+      ],
+      "contact": "james.wilson@university.edu",
+      "specialties": ["Requirements engineering", "UML diagrams", "Agile methods"]
+    },
+    {
+      "ta_name": "Sarah Brown",
+      "course": "Computer Networks",
+      "sessions": [
+        {
+          "date": "2025-10-15",
+          "day": "Wednesday",
+          "time": "13:00-15:00",
+          "location": "Network Lab, TA Room 230"
+        },
+        {
+          "date": "2025-10-22",
+          "day": "Wednesday",
+          "time": "13:00-15:00",
+          "location": "Network Lab, TA Room 230"
+        }
+      ],
+      "contact": "sarah.brown@university.edu",
+      "specialties": ["Wireshark", "TCP/IP", "Network security"]
+    }
+  ],
+
+  "study_groups": [
+    {
+      "course": "Database Systems",
+      "sessions": [
+        {
+          "date": "2025-10-12",
+          "day": "Sunday",
+          "time": "14:00-16:00",
+          "location": "Library, Study Room 3B"
+        },
+        {
+          "date": "2025-10-19",
+          "day": "Sunday",
+          "time": "14:00-16:00",
+          "location": "Library, Study Room 3B"
+        }
+      ],
+      "members": ["Alex Johnson", "Sam Chen", "Maya Rodriguez", "Tom Anderson"],
+      "notes": "Weekly study group. We go through homework problems together."
+    },
+    {
+      "course": "Machine Learning",
+      "sessions": [
+        {
+          "date": "2025-10-18",
+          "day": "Saturday",
+          "time": "10:00-12:00",
+          "location": "Coffee Shop near campus"
+        },
+        {
+          "date": "2025-10-25",
+          "day": "Saturday",
+          "time": "10:00-12:00",
+          "location": "Coffee Shop near campus"
+        }
+      ],
+      "members": ["Alex Johnson", "Jessica Park", "Ryan Kim"],
+      "notes": "Informal group. We discuss concepts and help each other with coding."
+    }
+  ],
+
+  "exams": [
+    {
+      "course": "Database Systems",
+      "type": "Midterm",
+      "date": "2025-10-22",
+      "time": "14:00-15:30",
+      "location": "CS Building, Room 310",
+      "coverage": "Chapters 1-6: SQL, Relational Algebra, Normalization, Indexing",
+      "format": "Written + SQL queries",
+      "study_hours_needed": 10
+    },
+    {
+      "course": "Data Structures and Algorithms",
+      "type": "Midterm",
+      "date": "2025-10-28",
+      "time": "09:00-10:30",
+      "location": "Engineering Building, Room 205",
+      "coverage": "Arrays, Linked Lists, Stacks, Queues, Trees, Sorting",
+      "format": "Written + Coding problems",
+      "study_hours_needed": 12
+    }
+  ],
+
+  "work_schedule": [
+    {
+      "job": "CS Tutor - Learning Center",
+      "sessions": [
+        {
+          "date": "2025-10-13",
+          "day": "Monday",
+          "time": "18:00-20:00",
+          "location": "Student Learning Center, Room 102"
+        },
+        {
+          "date": "2025-10-15",
+          "day": "Wednesday",
+          "time": "18:00-20:00",
+          "location": "Student Learning Center, Room 102"
+        },
+        {
+          "date": "2025-10-20",
+          "day": "Monday",
+          "time": "18:00-20:00",
+          "location": "Student Learning Center, Room 102"
+        },
+        {
+          "date": "2025-10-22",
+          "day": "Wednesday",
+          "time": "18:00-20:00",
+          "location": "Student Learning Center, Room 102"
+        }
+      ],
+      "pay_rate": 15.00,
+      "notes": "Help underclassmen with intro CS courses"
+    },
+    {
+      "job": "Research Assistant - AI Lab",
+      "sessions": [
+        {
+          "date": "2025-10-17",
+          "day": "Friday",
+          "time": "10:00-13:00",
+          "location": "AI Lab, Room 150"
+        },
+        {
+          "date": "2025-10-24",
+          "day": "Friday",
+          "time": "10:00-13:00",
+          "location": "AI Lab, Room 150"
+        }
+      ],
+      "supervisor": "Prof. David Martinez",
+      "pay_rate": 18.00,
+      "notes": "Working on neural network optimization project"
+    }
+  ],
+
+  "personal_commitments": [
+    {
+      "activity": "Gym / Workout",
+      "sessions": [
+        {
+          "date": "2025-10-14",
+          "day": "Tuesday",
+          "time": "07:00-08:00",
+          "location": "Campus Recreation Center"
+        },
+        {
+          "date": "2025-10-16",
+          "day": "Thursday",
+          "time": "07:00-08:00",
+          "location": "Campus Recreation Center"
+        },
+        {
+          "date": "2025-10-18",
+          "day": "Saturday",
+          "time": "07:00-08:00",
+          "location": "Campus Recreation Center"
+        },
+        {
+          "date": "2025-10-21",
+          "day": "Tuesday",
+          "time": "07:00-08:00",
+          "location": "Campus Recreation Center"
+        },
+        {
+          "date": "2025-10-23",
+          "day": "Thursday",
+          "time": "07:00-08:00",
+          "location": "Campus Recreation Center"
+        },
+        {
+          "date": "2025-10-25",
+          "day": "Saturday",
+          "time": "07:00-08:00",
+          "location": "Campus Recreation Center"
+        }
+      ],
+      "priority": "medium",
+      "notes": "Important for mental and physical health"
+    },
+    {
+      "activity": "CS Club Meeting",
+      "sessions": [
+        {
+          "date": "2025-10-15",
+          "day": "Wednesday",
+          "time": "18:30-19:30",
+          "location": "CS Building, Room 110"
+        },
+        {
+          "date": "2025-10-22",
+          "day": "Wednesday",
+          "time": "18:30-19:30",
+          "location": "CS Building, Room 110"
+        }
+      ],
+      "priority": "low",
+      "notes": "Networking and tech talks"
+    },
+    {
+      "activity": "Hackathon Team Practice",
+      "sessions": [
+        {
+          "date": "2025-10-18",
+          "day": "Saturday",
+          "time": "14:00-17:00",
+          "location": "Maker Space"
+        },
+        {
+          "date": "2025-10-25",
+          "day": "Saturday",
+          "time": "14:00-17:00",
+          "location": "Maker Space"
+        }
+      ],
+      "priority": "medium",
+      "notes": "Preparing for upcoming hackathon"
+    }
+  ],
+
+  "preferences": {
+    "study_style": "visual learner, prefers hands-on practice",
+    "best_study_time": "morning (8am-12pm)",
+    "break_frequency": "25min work / 5min break (Pomodoro)",
+    "stress_level": "medium-high",
+    "sleep_schedule": "23:00-07:00",
+    "priorities": ["maintain GPA above 3.5", "complete ML project", "prepare for internship interviews"]
+  },
+
+  "goals": {
+    "short_term": [
+      "Finish all assignments on time this week",
+      "Understand AVL tree rotations completely",
+      "Practice SQL queries for midterm"
+    ],
+    "long_term": [
+      "Land summer internship at tech company",
+      "Build strong portfolio of ML projects",
+      "Maintain Dean's List status"
+    ]
+  }
+}
