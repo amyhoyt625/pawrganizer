@@ -1,42 +1,6 @@
 [
   {
-    "id": 50963562932417,
-    "title": "Global Study Expo\u2013 Nigeria, Africa",
-    "description": "We are thrilled to visit Nigeria, Northeastern University\u2019s Global Study Expo\u2014Africa. Take advantage of meeting Northeastern representative Harsh Mehta, Recruiting Specialist on Saturday October 11, 2...",
-    "start": "2025-10-11T11:00:00-04:00",
-    "end": null,
-    "location": "TBD",
-    "photo_url": "https://localist-images.azureedge.net/photos/172899/huge/0cecdb2447560dfe3be015188a945119dd06002e.jpg",
-    "event_type": "General",
-    "event_url": "https://calendar.northeastern.edu/event/global-study-expo-nigeria-africa",
-    "source": "NEU Calendar"
-  },
-  {
-    "id": 50409805207357,
-    "title": "Men's Soccer vs. Monmouth",
-    "description": "Come cheer on men's soccer at Parsons Field!...",
-    "start": "2025-10-11T13:00:00-04:00",
-    "end": null,
-    "location": "Parsons Field",
-    "photo_url": "https://localist-images.azureedge.net/photos/50409805361986/huge/68c7baf99792c403d2b690bdb7b8007cb9afa8a1.jpg",
-    "event_type": "Athletics",
-    "event_url": "https://calendar.northeastern.edu/event/mens-soccer-vs-monmouth",
-    "source": "NEU Calendar"
-  },
-  {
-    "id": 50763862220387,
-    "title": "Women's Ice Hockey vs RPI",
-    "description": "Come cheer on the Women's Hockey team at Matthews Arena!...",
-    "start": "2025-10-11T14:00:00-04:00",
-    "end": "2025-10-11T16:00:00-04:00",
-    "location": "Matthews Arena",
-    "photo_url": "https://localist-images.azureedge.net/photos/50763712166312/huge/697fc18f6a70ce6729ebbb66f40744e124c33189.jpg",
-    "event_type": "Athletics",
-    "event_url": "https://calendar.northeastern.edu/event/womens-ice-hockey-vs-rpi",
-    "source": "NEU Calendar"
-  },
-  {
-    "id": 50963562945733,
+    "id": "50963562945733",
     "title": "Global Study Expo\u2013 Ghana (Accra), Africa",
     "description": "We are thrilled to visit Accra, Nigeria, Northeastern University\u2019s Global Study Expo\u2014Africa. Take advantage of meeting Northeastern representative Harsh Mehta, Recruiting Specialist on Sunday October ...",
     "start": "2025-10-12T12:00:00-04:00",
@@ -48,7 +12,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50339542539733,
+    "id": "50339542539733",
     "title": "Women's Soccer vs. Stony Brook",
     "description": "Come cheer on the women\u2019s soccer team at Parsons Field...",
     "start": "2025-10-12T13:00:00-04:00",
@@ -60,7 +24,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877413616000,
+    "id": "50877413616000",
     "title": "Daily Meditation ",
     "description": "Pause, breathe, and center yourself with a guided meditation to ease into the day. This daily practice offers a calm, supportive space to quiet the mind, release stress, and cultivate presence.\n \n\nWhe...",
     "start": "2025-10-13T12:00:00-04:00",
@@ -72,7 +36,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877341095365,
+    "id": "50877341095365",
     "title": "Daily Yoga",
     "description": "Daily Yoga\n\nFind your flow and reset with a guided yoga session designed to restore balance, flexibility, and calm. This daily practice invites you to move with intention, connect with your breath, an...",
     "start": "2025-10-13T16:00:00-04:00",
@@ -84,7 +48,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50972407015744,
+    "id": "50972407015744",
     "title": "Graduate Student Writing: CommLab Drop-In Writing Hours",
     "description": "Graduate students, are you looking for a time for focused research writing?  Join the CommLab drop-in writing hours on any Tuesday between 9 -11 am ET.  Drop in on any [\u2026]\n\nThe post Graduate Student W...",
     "start": "2025-10-14T09:00:00-04:00",
@@ -96,7 +60,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50957757950496,
+    "id": "50957757950496",
     "title": "Fall Talent Connect Career Fair",
     "description": "Talent Connect is Northeastern University\u2019s biannual, university-wide recruiting event. It enables employers to speak directly with students across all position types (Full Time/Part Time, Internship,...",
     "start": "2025-10-14T10:00:00-04:00",
@@ -108,7 +72,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50972407071048,
+    "id": "50972407071048",
     "title": "Global Study Expo\u2013 Ghana (Kumasi), Africa",
     "description": "We are thrilled to visit Ghana (Kumasi), Northeastern University\u2019s Global Study Expo\u2014Africa. Take advantage of meeting Northeastern representative Harsh Mehta, Recruiting Specialist on Tuesday October...",
     "start": "2025-10-14T11:00:00-04:00",
@@ -120,7 +84,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50972407049540,
+    "id": "50972407049540",
     "title": "LinkedIn, CV, Resume: CommLab Drop-In Hours",
     "description": "Graduate students, do you need to increase your on-line presence or update your CV or Resume?  Join the CommLab\u2019s LinkedIn, CV, and Resume drop-in workshops any Tuesday from 11 pm [\u2026]\n\nThe post Linked...",
     "start": "2025-10-14T11:00:00-04:00",
@@ -132,7 +96,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50981254596927,
+    "id": "50981254596927",
     "title": "ChemE Department Town Hall",
     "description": "Join Chair and Professor Rebecca Willits of the Chemical Engineering Department at 168 Snell Engineering Center as she provides updates and information about classes and the Department of Chemical Eng...",
     "start": "2025-10-14T12:00:00-04:00",
@@ -144,7 +108,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877413616000,
+    "id": "50877413616000",
     "title": "Daily Meditation ",
     "description": "Pause, breathe, and center yourself with a guided meditation to ease into the day. This daily practice offers a calm, supportive space to quiet the mind, release stress, and cultivate presence.\n \n\nWhe...",
     "start": "2025-10-14T12:00:00-04:00",
@@ -156,7 +120,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50753663204681,
+    "id": "50753663204681",
     "title": "Guest Workshop: Teaching with Writing in an AI-Infused World",
     "description": "Join Teaching Professor Crissy McMartin-Miller to explore challenges and opportunities to teaching with writing in the age of the AI. \n\n \n\nGenAI tools have challenged traditional writing assignments, ...",
     "start": "2025-10-14T12:00:00-04:00",
@@ -168,7 +132,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50507514503143,
+    "id": "50507514503143",
     "title": "Synthesizing Sources in Academic Writing",
     "description": "Synthesizing sources is an important skill in academic writing. It means bringing together ideas, evidence, and arguments from multiple texts to create a coherent discussion or an argument. It is diff...",
     "start": "2025-10-14T12:00:00-04:00",
@@ -180,7 +144,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50972407103820,
+    "id": "50972407103820",
     "title": "Library Webinar: Demystifying Open Access: Tools, Tips, and Support",
     "description": "Join Evan Simpson, Associate Dean for Experiential Learning, and Amy Lewontin, Collection Development Librarian, for a short, practical session highlighting the latest support available to help you pu...",
     "start": "2025-10-14T13:00:00-04:00",
@@ -192,7 +156,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50972407117136,
+    "id": "50972407117136",
     "title": "Michigan State University Graduate & Law School Fair",
     "description": "Join COE Graduate Admissions at the 2025 Michigan State University Graduate & Law School Fair in East Lansing, Michigan! Ask your questions about our graduate engineering programs across the U.S. [\u2026]\n...",
     "start": "2025-10-14T15:00:00-04:00",
@@ -204,7 +168,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877341095365,
+    "id": "50877341095365",
     "title": "Daily Yoga",
     "description": "Daily Yoga\n\nFind your flow and reset with a guided yoga session designed to restore balance, flexibility, and calm. This daily practice invites you to move with intention, connect with your breath, an...",
     "start": "2025-10-14T16:00:00-04:00",
@@ -216,7 +180,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50579203160746,
+    "id": "50579203160746",
     "title": "Reckonings Community Network Series: \"Re-Mix, Re-Map, Re-Imagine: Activism in Boston Chinatown\"",
     "description": "How can we engage with the history of activism and make connections to a more just future? In this workshop, designed and led by Lani Asunci\u00f3n and Joanna Tam,  Reckonings\u2019 Hidden Histories artists-in-...",
     "start": "2025-10-14T17:30:00-04:00",
@@ -228,7 +192,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50981254660423,
+    "id": "50981254660423",
     "title": "Crafting Posters with Visual Impact and Designing Poster Narratives:  CommLab Drop-In Hours",
     "description": "Working on a poster? Stop by the CommLab Drop-In hours to brainstorm ideas, get feedback and fine tune the visual and oral presentation of your research or project. Join any [\u2026]\n\nThe post Crafting Pos...",
     "start": "2025-10-15T10:00:00-04:00",
@@ -240,7 +204,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50668204483589,
+    "id": "50668204483589",
     "title": "Efficient Use of AI Projects",
     "description": "Are you using Claude or Copilot but struggling to maintain context across conversations or collaborate effectively with your team? Discover how AI can revolutionize your workflows in this training ses...",
     "start": "2025-10-15T10:00:00-04:00",
@@ -252,7 +216,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50957757950496,
+    "id": "50957757950496",
     "title": "Fall Talent Connect Career Fair",
     "description": "Talent Connect is Northeastern University\u2019s biannual, university-wide recruiting event. It enables employers to speak directly with students across all position types (Full Time/Part Time, Internship,...",
     "start": "2025-10-15T10:00:00-04:00",
@@ -264,7 +228,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877413616000,
+    "id": "50877413616000",
     "title": "Daily Meditation ",
     "description": "Pause, breathe, and center yourself with a guided meditation to ease into the day. This daily practice offers a calm, supportive space to quiet the mind, release stress, and cultivate presence.\n \n\nWhe...",
     "start": "2025-10-15T12:00:00-04:00",
@@ -276,7 +240,19 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50727780404834,
+    "id": "50990101453125",
+    "title": "University of Illinois at Urbana-Champaign Graduate and Professional School Fair",
+    "description": "Join COE Graduate Admissions at the 2025 University of Illinois at Urbana-Champaign Graduate and Professional School Fair in Urbana, Illinois! Ask your questions about our graduate engineering program...",
+    "start": "2025-10-15T12:00:00-04:00",
+    "end": null,
+    "location": "TBD",
+    "photo_url": "https://localist-images.azureedge.net/photos/172899/huge/0cecdb2447560dfe3be015188a945119dd06002e.jpg",
+    "event_type": "General",
+    "event_url": "https://calendar.northeastern.edu/event/university-of-illinois-at-urbana-champaign-graduate-and-professional-school-fair",
+    "source": "NEU Calendar"
+  },
+  {
+    "id": "50727780404834",
     "title": "Augmenting Talent from Within: AI, Data Literacy, and Intrapreneurial Innovation",
     "description": "AI\u2019s greatest potential isn\u2019t in replacing people: it\u2019s in amplifying human capability.\n\nThis session looks at concrete ways organizations are using AI and data to improve decision-making, build skill...",
     "start": "2025-10-15T13:00:00-04:00",
@@ -288,7 +264,19 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50668204483589,
+    "id": "50990101466441",
+    "title": "Scientific Oral Communication : CommLab Drop-In Workshops",
+    "description": "The NU CommLab is hosting a weekly hybrid Scientific Oral Communication Drop-in practice for graduate students. Drop-in virtually or in-person any week to practice for your upcoming oral exams, propos...",
+    "start": "2025-10-15T13:30:00-04:00",
+    "end": null,
+    "location": "TBD",
+    "photo_url": "https://localist-images.azureedge.net/photos/172899/huge/0cecdb2447560dfe3be015188a945119dd06002e.jpg",
+    "event_type": "General",
+    "event_url": "https://calendar.northeastern.edu/event/scientific-oral-communication-commlab-drop-in-workshops-6835",
+    "source": "NEU Calendar"
+  },
+  {
+    "id": "50668204483589",
     "title": "Efficient Use of AI Projects",
     "description": "Are you using Claude or Copilot but struggling to maintain context across conversations or collaborate effectively with your team? Discover how AI can revolutionize your workflows in this training ses...",
     "start": "2025-10-15T14:00:00-04:00",
@@ -300,7 +288,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877341095365,
+    "id": "50877341095365",
     "title": "Daily Yoga",
     "description": "Daily Yoga\n\nFind your flow and reset with a guided yoga session designed to restore balance, flexibility, and calm. This daily practice invites you to move with intention, connect with your breath, an...",
     "start": "2025-10-15T16:00:00-04:00",
@@ -312,7 +300,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877256621695,
+    "id": "50877256621695",
     "title": "Is International Cooperation Still Possible?",
     "description": "Join the Center for International Affairs and World Cultures and Norwegian Institute for International Affairs for a livestreamed keynote address from Oslo on, \"Is international Cooperation still poss...",
     "start": "2025-10-16T09:00:00-04:00",
@@ -324,7 +312,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877413616000,
+    "id": "50877413616000",
     "title": "Daily Meditation ",
     "description": "Pause, breathe, and center yourself with a guided meditation to ease into the day. This daily practice offers a calm, supportive space to quiet the mind, release stress, and cultivate presence.\n \n\nWhe...",
     "start": "2025-10-16T12:00:00-04:00",
@@ -336,7 +324,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50667902284410,
+    "id": "50667902284410",
     "title": "Digital Community of Practice Office Hours ",
     "description": "These office hour sessions, run by the IT Services' Digital Solutions Engineers, offer Northeastern University staff, faculty, and students the opportunity to have targeted assistance and brainstormin...",
     "start": "2025-10-16T13:00:00-04:00",
@@ -348,7 +336,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50957468743979,
+    "id": "50957468743979",
     "title": "Applied and Interdisciplinary Mathematics (AIM) Seminar",
     "description": "Date:  Thursday, October 16, 2025\nTime: 2:00 pm\nLocation:  Seminar room EXP-701A \n\nSpeaker: Willie Harrison (Brigham Young University)\nTitle:  Applications of Vector Spaces in Wiretap Code Constructio...",
     "start": "2025-10-16T14:00:00-04:00",
@@ -360,7 +348,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50896407200584,
+    "id": "50896407200584",
     "title": "Leading Voices: Margaret Schedel, Composer",
     "description": "Sonification You Can Use \u2014 How x-ray scattering and ultrafast experiments become clear, listenable audio for analysis, accessibility, and art....",
     "start": "2025-10-16T15:00:00-04:00",
@@ -372,7 +360,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877341095365,
+    "id": "50877341095365",
     "title": "Daily Yoga",
     "description": "Daily Yoga\n\nFind your flow and reset with a guided yoga session designed to restore balance, flexibility, and calm. This daily practice invites you to move with intention, connect with your breath, an...",
     "start": "2025-10-16T16:00:00-04:00",
@@ -384,7 +372,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50781173288934,
+    "id": "50781173288934",
     "title": "Remote Sensing: Artists in Conversation",
     "description": "Join us for an engaging discussion on place-based making, intersectional approaches to climate research, and environmental and cultural stewardship with artists Beatriz Cortez, Hannah Perrine Mode, an...",
     "start": "2025-10-16T17:00:00-04:00",
@@ -396,7 +384,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877413616000,
+    "id": "50877413616000",
     "title": "Daily Meditation ",
     "description": "Pause, breathe, and center yourself with a guided meditation to ease into the day. This daily practice offers a calm, supportive space to quiet the mind, release stress, and cultivate presence.\n \n\nWhe...",
     "start": "2025-10-17T12:00:00-04:00",
@@ -408,7 +396,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877758392860,
+    "id": "50877758392860",
     "title": "Circle of Life",
     "description": "Circle of Life\n\n \n\nCome together in a welcoming small-group setting for open, meaningful conversations on life\u2019s themes \u2014 from connection and growth to the everyday experiences that shape who we are.\n...",
     "start": "2025-10-17T14:00:00-04:00",
@@ -420,7 +408,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50339606185811,
+    "id": "50339606185811",
     "title": "Field Hockey vs. Hofstra",
     "description": "Come cheer on the field hockey team at Dedham Field...",
     "start": "2025-10-17T15:00:00-04:00",
@@ -432,7 +420,7 @@
     "source": "NEU Calendar"
   },
   {
-    "id": 50877341095365,
+    "id": "50877341095365",
     "title": "Daily Yoga",
     "description": "Daily Yoga\n\nFind your flow and reset with a guided yoga session designed to restore balance, flexibility, and calm. This daily practice invites you to move with intention, connect with your breath, an...",
     "start": "2025-10-17T16:00:00-04:00",
@@ -444,115 +432,79 @@
     "source": "NEU Calendar"
   },
   {
+    "id": "50693132790331",
+    "title": "Undergraduate Case Competition on Emerging Markets",
+    "description": "Following the success of last year's inaugural event, the Center for Emerging Markets (CEM) is excited to announce our second annual Undergraduate Case Competition on Emerging Markets on Saturday, Oct...",
+    "start": "2025-10-18T09:30:00-04:00",
+    "end": "2025-10-18T16:00:00-04:00",
+    "location": "Northeastern University Boston Campus",
+    "photo_url": "https://localist-images.azureedge.net/photos/50693132853828/huge/eff1aa4d950f45ecc08a117cddfa25d8578a04f1.jpg",
+    "event_type": "Workshop",
+    "event_url": "https://calendar.northeastern.edu/event/undergraduate-case-competition-on-emerging-markets",
+    "source": "NEU Calendar"
+  },
+  {
+    "id": "50781161095928",
+    "title": "Community Cyanotype Workshop with Gallery 360 ",
+    "description": "Join Northeastern's Gallery 360 for an artist workshop with Hannah Perrine Mode, an artist, educator, and researcher working at the intersections of art and environmental science. Working primarily be...",
+    "start": "2025-10-18T10:30:00-04:00",
+    "end": "2025-10-18T12:30:00-04:00",
+    "location": "1175 Tremont Street",
+    "photo_url": "https://localist-images.azureedge.net/photos/50781161192191/huge/1bd13e21d21b03d2aa2534df902d0b28d18b1023.jpg",
+    "event_type": "Workshop",
+    "event_url": "https://calendar.northeastern.edu/event/community-cyanotype-workshop-with-gallery-360",
+    "source": "NEU Calendar"
+  },
+  {
+    "id": "50943203784084",
+    "title": "Wind Ensemble Outdoor Concert",
+    "description": "Prof. Allen Feinstein, director\nSaturday, October 18, 12:30pm (rain\ndate Sunday, October 19)...",
+    "start": "2025-10-18T12:30:00-04:00",
+    "end": "2025-10-18T14:30:00-04:00",
+    "location": "Centennial Common",
+    "photo_url": "https://localist-images.azureedge.net/photos/50943203813785/huge/9fea05fd00e89f70e1d99dcc0dc2c43362b1c288.jpg",
+    "event_type": "General",
+    "event_url": "https://calendar.northeastern.edu/event/wind-ensemble-outdoor-concert",
+    "source": "NEU Calendar"
+  },
+  {
+    "id": "50409820263591",
+    "title": "Men's Soccer vs. Drexel",
+    "description": "Come cheer on men's soccer at Parsons Field for Senior Day!...",
+    "start": "2025-10-18T13:00:00-04:00",
+    "end": null,
+    "location": "Parsons Field",
+    "photo_url": "https://localist-images.azureedge.net/photos/50409820461228/huge/bfeb0be1afa139cedf482ec5ee21ab64b2007710.jpg",
+    "event_type": "Athletics",
+    "event_url": "https://calendar.northeastern.edu/event/mens-soccer-vs-drexel",
+    "source": "NEU Calendar"
+  },
+  {
+    "id": "50408926403580",
+    "title": "Volleyball vs. Charleston",
+    "description": "Come cheer on the volleyball team on Solomon Court at Cabot Center!...",
+    "start": "2025-10-18T13:00:00-04:00",
+    "end": null,
+    "location": "Solomon Court",
+    "photo_url": "https://localist-images.azureedge.net/photos/50408926567425/huge/824ffc2932a794f08fa071a280128d89e6b16c85.jpg",
+    "event_type": "Athletics",
+    "event_url": "https://calendar.northeastern.edu/event/volleyball-vs-charleston",
+    "source": "NEU Calendar"
+  },
+  {
+    "id": "50710651277466",
+    "title": "Men's Ice Hockey vs Harvard (Exhibition)",
+    "description": "Come cheer on the Men's Hockey Team at Matthews Arena!...",
+    "start": "2025-10-18T17:00:00-04:00",
+    "end": "2025-10-18T19:00:00-04:00",
+    "location": "Matthews Arena",
+    "photo_url": "https://localist-images.azureedge.net/photos/50710566900532/huge/de02437dde5ef049c253bcacb04e70388345f304.jpg",
+    "event_type": "Athletics",
+    "event_url": "https://calendar.northeastern.edu/event/mens-ice-hockey-vs-harvard-exhibition",
+    "source": "NEU Calendar"
+  },
+  {
     "id": "khoury_0",
-    "title": "Khoury Bridge: Job search strategy for upcoming graduates (hybrid/Boston)",
-    "description": "If you're a senior and wondering what comes next, you're not alone. Let Khoury Bridge,\u00a0our new career and postgrad planning series,\u00a0help you navigate the steps to take to get \"full-time ready.\"\u00a0...",
-    "start": "2025-09-30T12:00:00-04:00",
-    "end": "2025-09-30T13:00:00-04:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/khoury-bridge-full-time-ready-your-job-search-strategy-with-pat-leomi-of-nu-career-designhybrid/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_1",
-    "title": "Khoury College office hours: Bellevue College (Seattle)",
-    "description": "Attend an in person office hour to learn more about all the programs available at our Seattle Campus....",
-    "start": "2025-10-01T11:30:00-07:00",
-    "end": "2025-10-01T14:00:00-07:00",
-    "location": "Bellevue College",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/office-hours-at-bellevue-college/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_2",
-    "title": "Khoury in Arlington Webinar",
-    "description": "Join our virtual session to learn more about the Northeastern University Arlington campus in Rosslyn!...",
-    "start": "2025-10-02T13:00:00-05:00",
-    "end": "2025-10-02T14:00:00-05:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/khoury-in-arlington-webinar-9/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_3",
-    "title": "Break Into Tech: Virtual Tech Talk",
-    "description": "Align Master's programs: Join other curious students and professionals with no tech background to learn about flexible pathways to a master\u2019s degree in computer science, data science, and cybersecurit...",
-    "start": "2025-10-02T19:00:00-04:00",
-    "end": "2025-10-02T20:30:00-04:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/break-into-tech-virtual-tech-talk-9/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_4",
-    "title": "Khoury in Miami Webinar",
-    "description": "Join our virtual session to learn more about the Northeastern University Miami campus in Wynwood!...",
-    "start": "2025-10-03T13:00:00-04:00",
-    "end": "2025-10-03T14:00:00-04:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/khoury-in-miami-webinar-6/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_5",
-    "title": "Coffee with Northeastern University at Virginia Tech",
-    "description": "Stop by to have a cup of coffee with us and let\u2019s chat about how you can further your career in the tech field or start an exciting new career through the Align Master\u2019s program....",
-    "start": "2025-10-07T09:00:00-04:00",
-    "end": "2025-10-07T11:00:00-04:00",
-    "location": "Lighthouse Coffee",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/coffee-with-northeastern-university-virginia-tech/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_6",
-    "title": "Discover Khoury Webinar",
-    "description": "Whether you are looking to advance your tech career, specialize in a specific area, or break into tech, Northeastern University\u2019s Discover Khoury webinar will provide you with information on the myria...",
-    "start": "2025-10-07T15:30:00-04:00",
-    "end": "2025-10-07T16:30:00-04:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/discover-khoury-2/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_7",
-    "title": "Align in Miami Webinar",
-    "description": "Are you interested in tech but don't have a tech background? This information session will show you how to bridge the gap for people without a tech background to earn a master\u2019s degree, in as little a...",
-    "start": "2025-10-09T12:00:00-04:00",
-    "end": "2025-10-09T13:00:00-04:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/align-in-miami-webinar-6/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_8",
-    "title": "Khoury Bridge: AMA agent-assisted programming (hybrid/Boston)",
-    "description": "Curious about where AI is headed? Hear from Ben Senescu, a 2021 graduate who cofounded Patrol, a company focused on making Shopify stores more accessible with LLMs. Discussion topics include: This is ...",
-    "start": "2025-10-10T12:00:00-04:00",
-    "end": "2025-10-10T13:00:00-04:00",
-    "location": "West Village H Room 166/168",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/khoury-bridge-ama-agent-assisted-programing-with-ben-senescu-khoury-21-founding-engineer-at-patrol/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_9",
     "title": "Networking discussion: &#8220;Taco &#8217;bout Tech&#8221; with Northeastern University (Miami)",
     "description": "Are you looking for more opportunities to network and discuss Tech in Miami? Register now for this informal chance to meet like-minded individuals....",
     "start": "2025-10-13T18:00:00-04:00",
@@ -564,7 +516,7 @@
     "source": "Khoury College"
   },
   {
-    "id": "khoury_10",
+    "id": "khoury_1",
     "title": "Khoury in Seattle Webinar",
     "description": "Join our virtual session to learn more about the Northeastern University Seattle campus!...",
     "start": "2025-10-14T12:00:00-07:00",
@@ -576,7 +528,7 @@
     "source": "Khoury College"
   },
   {
-    "id": "khoury_11",
+    "id": "khoury_2",
     "title": "Khoury graduate programs information table (Boston)",
     "description": "Learn more about graduate programs at Khoury. Meet student ambassador, Tamiyoo Desir....",
     "start": "2025-10-14T14:00:00-04:00",
@@ -588,7 +540,7 @@
     "source": "Khoury College"
   },
   {
-    "id": "khoury_12",
+    "id": "khoury_3",
     "title": "Prospective master\u2019s student drop-in session (virtual)",
     "description": "Attend a drop-in session to ask any questions you have about your application, career interest, personal goals, next steps, and more!...",
     "start": "2025-10-15T12:00:00-04:00",
@@ -600,7 +552,7 @@
     "source": "Khoury College"
   },
   {
-    "id": "khoury_13",
+    "id": "khoury_4",
     "title": "Break Into Tech: Vancouver",
     "description": "Align Master's programs: Join other curious students and professionals with no tech background to learn about flexible pathways to a master\u2019s degree in computer science, data science, and cybersecurit...",
     "start": "2025-10-15T18:00:00-07:00",
@@ -612,7 +564,7 @@
     "source": "Khoury College"
   },
   {
-    "id": "khoury_14",
+    "id": "khoury_5",
     "title": "Khoury Bridge: LinkedIn profile brand building (hybrid/Boston)",
     "description": "Khoury seniors: Still searching for the perfect post-grad position? Join our interactive presentation with 2018 graduate Cassie Moreno to learn how to leverage your LinkedIn profile, build your person...",
     "start": "2025-10-15T18:00:00-04:00",
@@ -624,7 +576,7 @@
     "source": "Khoury College"
   },
   {
-    "id": "khoury_15",
+    "id": "khoury_6",
     "title": "Discover CodeSignal (Boston)",
     "description": "Join us for an exciting introduction to CodeSignal, a cutting-edge platform that combines powerful assessment tools with interactive learning experiences. This event is your opportunity to explore Cod...",
     "start": "2025-10-16T09:00:00-04:00",
@@ -636,7 +588,7 @@
     "source": "Khoury College"
   },
   {
-    "id": "khoury_16",
+    "id": "khoury_7",
     "title": "Khoury graduate programs information table (Boston)",
     "description": "Learn more about graduate programs at Khoury. Meet student ambassador, Tamiyoo Desir....",
     "start": "2025-10-16T10:00:00-04:00",
@@ -648,7 +600,7 @@
     "source": "Khoury College"
   },
   {
-    "id": "khoury_17",
+    "id": "khoury_8",
     "title": "Break Into Tech Social: Oakland",
     "description": "Meet us for a Break into Tech Social to learn how 1200+ students with no computer science background have started new careers in tech....",
     "start": "2025-10-16T17:00:00-07:00",
@@ -660,7 +612,7 @@
     "source": "Khoury College"
   },
   {
-    "id": "khoury_18",
+    "id": "khoury_9",
     "title": "Break Into Tech: Seattle",
     "description": "Align Master's programs: Join other curious students and professionals with no tech background to learn about flexible pathways to a master\u2019s degree in computer science, data science, and cybersecurit...",
     "start": "2025-10-18T10:00:00-07:00",
@@ -672,7 +624,7 @@
     "source": "Khoury College"
   },
   {
-    "id": "khoury_19",
+    "id": "khoury_10",
     "title": "Break Into Tech: Silicon Valley",
     "description": "Align Master's programs: Join other curious students and professionals with no tech background to learn about flexible pathways to a master\u2019s degree in computer science, data science, and cybersecurit...",
     "start": "2025-10-18T11:00:00-07:00",
@@ -682,150 +634,6 @@
     "event_type": "Computer Science",
     "event_url": "https://www.khoury.northeastern.edu/event/break-into-tech-silicon-valley/",
     "source": "Khoury College"
-  },
-  {
-    "id": "khoury_20",
-    "title": "Study abroad info session for Khoury undergraduate students (virtual)",
-    "description": "Join Khoury Undergraduate Advising to explore your study abroad options!...",
-    "start": "2025-10-20T18:00:00-04:00",
-    "end": "2025-10-20T19:00:00-04:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/study-abroad-info-session-for-khoury-undergraduate-students-2/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_21",
-    "title": "Tech Graduate Pathways in Canada: CS, AI, and beyond (virtual)",
-    "description": "This information session will show you how to bridge the gap for people without a tech background to earn a master\u2019s degree, in as little as 2.5 years, and enter the tech industry successfully....",
-    "start": "2025-10-21T17:00:00-07:00",
-    "end": "2025-10-21T18:00:00-07:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/tech-graduate-pathways-in-canada-cs-ai-and-beyond-virtual-2/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_22",
-    "title": "Break Into Tech: Boston",
-    "description": "Align Master's programs: Join other curious students and professionals with no tech background to learn about flexible pathways to a master\u2019s degree in computer science, data science, and cybersecurit...",
-    "start": "2025-10-21T18:00:00-04:00",
-    "end": "2025-10-21T19:30:00-04:00",
-    "location": "Northeastern University",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/break-into-tech-boston-2/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_23",
-    "title": "PlusOne programs: Undergraduate info session (virtual)",
-    "description": "This info session, hosted by Khoury Undergraduate Advising, will provide students with an overview of their PlusOne degree options and a review of admission and progression requirements. ...",
-    "start": "2025-10-22T12:00:00-04:00",
-    "end": "2025-10-22T13:00:00-04:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/khourys-plusone-programs-undergraduate-info-session-2/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_24",
-    "title": "Tech Track: How your experience pairs with computer science (virtual)",
-    "description": "Join our\u00a0graduate student ambassadors\u00a0as they share how their diverse academic backgrounds have shaped their journey in tech....",
-    "start": "2025-10-22T16:00:00-04:00",
-    "end": "2025-10-22T17:00:00-04:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/tech-track-how-your-experience-pairs-with-cs/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_25",
-    "title": "Break Into Tech Social: Seattle",
-    "description": "Meet us for a Break into Tech Social to learn how 1200+ students with no computer science background have started new careers in tech....",
-    "start": "2025-10-22T17:00:00-07:00",
-    "end": "2025-10-22T19:00:00-07:00",
-    "location": "Ba Bar University Village",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/break-into-tech-social-ba-bar-in-u-village-seattle-wa/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_26",
-    "title": "Panel discussion: Intersection of AI, Cybersecurity, and Policy (Arlington, VA)",
-    "description": "Join our expert panel for an engaging discussion on the intersection of cybersecurity and AI policy. Our distinguished panelists and moderator will delve into essential policy frameworks, including ri...",
-    "start": "2025-10-22T18:00:00-04:00",
-    "end": "2025-10-22T20:00:00-04:00",
-    "location": "Northeastern University Arlington",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/intersection-of-ai-cybersecurity-and-policy/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_27",
-    "title": "Break Into Tech: Portland",
-    "description": "Align Master's programs: Join other curious students and professionals with no tech background to learn about flexible pathways to a master\u2019s degree in computer science, data science, and cybersecurit...",
-    "start": "2025-10-23T18:00:00-04:00",
-    "end": "2025-10-23T19:30:00-04:00",
-    "location": "The Roux Institute at Northeastern University",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/break-into-tech-portland/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_28",
-    "title": "Preparing for spring registration: Choosing your computer science concentration (virtual)",
-    "description": "Khoury College Undergraduate Advising is hosting a computer science concentration event for students to learn about the five concentration areas available for declaration within the BA/BSCS degree pro...",
-    "start": "2025-10-27T17:00:00-04:00",
-    "end": "2025-10-27T18:00:00-04:00",
-    "location": "",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/preparing-for-spring-registration-choosing-your-computer-science-concentration-virtual/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_29",
-    "title": "Break Into Tech: San Diego",
-    "description": "Align Master's programs: Join other curious students and professionals with no tech background to learn about flexible pathways to a master\u2019s degree in computer science, data science, and cybersecurit...",
-    "start": "2025-10-29T18:00:00-07:00",
-    "end": "2025-10-29T19:30:00-07:00",
-    "location": "UC San Diego",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/break-into-tech-san-diego/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "khoury_30",
-    "title": "Break Into Tech: New York",
-    "description": "Align Master's programs: Join other curious students and professionals with no tech background to learn about flexible pathways to a master\u2019s degree in computer science, data science, and cybersecurit...",
-    "start": "2025-10-30T18:30:00-04:00",
-    "end": "2025-10-30T20:00:00-04:00",
-    "location": "Jay Conference Fifth Ave",
-    "photo_url": "",
-    "event_type": "Computer Science",
-    "event_url": "https://www.khoury.northeastern.edu/event/break-into-tech-new-york/",
-    "source": "Khoury College"
-  },
-  {
-    "id": "career_12172",
-    "title": "Networking and Professional Branding Through LinkedIn Coaching Lab",
-    "description": "<p>Most job opportunities come through relationships, not applying indiscriminately online. Networking in person, on social media, and via other platforms is vital. Through this coaching lab, you will...",
-    "start": "2025-10-10 12:00:00",
-    "end": "2025-10-10 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/networking-and-professional-branding-through-linkedin-coaching-lab-22/",
-    "source": "Career Services"
   },
   {
     "id": "career_12402",
@@ -948,471 +756,63 @@
     "source": "Career Services"
   },
   {
-    "id": "career_12252",
-    "title": "Experiential Expo with Employer Engagement and Career Design",
-    "description": "<p>Want to get involved in something beyond the classroom; but not sure where to start?!&#13;<br />\nWhether you&#8217;re interested in global experiences, undergraduate research, community engagement,...",
-    "start": "2025-10-20 12:00:00",
-    "end": "2025-10-20 14:00:00",
-    "location": "Check event page",
+    "id": "spiritual_1631",
+    "title": "Yoga Nidra &#038; Aromatherapy",
+    "description": "",
+    "start": "2025-10-14 05:00:00",
+    "end": "2025-10-14 18:00:00",
+    "location": "200 Ell Hall",
     "photo_url": "",
-    "event_type": "Career Design - Events/Programs (Experiential)",
-    "event_url": "https://careers.northeastern.edu/event/experiential-expo-with-employer-engagement-and-career-design/",
-    "source": "Career Services"
+    "event_type": "Wellness & Spirituality",
+    "event_url": "https://spirituallife.northeastern.edu/event/yoga-nidra-aromatherapy/",
+    "source": "Spiritual Life"
   },
   {
-    "id": "career_12253",
-    "title": "Interviewing with Confidence Coaching Lab",
-    "description": "<p>Learn the best practices in interview preparation and mindset along with strategies to highlight your strengths so you can tell your story with confidence.&#13;<br />\nThis session is part of our co...",
-    "start": "2025-10-20 12:00:00",
-    "end": "2025-10-20 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/interviewing-with-confidence-coaching-lab-288/",
-    "source": "Career Services"
+    "id": "spiritual_10005498",
+    "title": "Yoga Nidra &#038; Aromatherapy",
+    "description": "",
+    "start": "2025-10-14 17:00:00",
+    "end": "2025-10-14 18:00:00",
+    "location": "Sacred Space",
+    "photo_url": "https://spirituallife.northeastern.edu/wp-content/uploads/2025/09/Yoga-Nidra-Aromatherapy-4-x-4-in.png",
+    "event_type": "Wellness & Spirituality",
+    "event_url": "https://spirituallife.northeastern.edu/event/yoga-nidra-aromatherapy-2/2025-10-14/",
+    "source": "Spiritual Life"
   },
   {
-    "id": "career_12254",
-    "title": "Revising Your Resume Coaching Lab",
-    "description": "<p>You will revise your resume often as you gain experience and pursue new goals. Learn the key principles of resume design and how to tailor resumes strategically for a particular opportunity. &#13;<...",
-    "start": "2025-10-20 17:00:00",
-    "end": "2025-10-20 18:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/revising-your-resume-coaching-lab-345/",
-    "source": "Career Services"
+    "id": "spiritual_10005493",
+    "title": "Creative Free Writing",
+    "description": "",
+    "start": "2025-10-14 17:30:00",
+    "end": "2025-10-14 18:30:00",
+    "location": "Sacred Space",
+    "photo_url": "https://spirituallife.northeastern.edu/wp-content/uploads/2025/09/Creative-free-writing-Fall-2025-4x4-2.png",
+    "event_type": "Wellness & Spirituality",
+    "event_url": "https://spirituallife.northeastern.edu/event/creative-free-writing/2025-10-14/",
+    "source": "Spiritual Life"
   },
   {
-    "id": "career_12348",
-    "title": "Career Studio on the Go with Career Design",
-    "description": "<p>Curry Student Center, Campus Crossroads (next to the bookstore and market) &#13;<br />\nMonday-Thursday, 6:00-8:00 PM &#13;<br />\nNeed quick career advice? Career Studio On-the-Go brings personalize...",
-    "start": "2025-10-20 18:00:00",
-    "end": "2025-10-20 20:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events / Programs",
-    "event_url": "https://careers.northeastern.edu/event/career-studio-on-the-go-with-career-design-71/",
-    "source": "Career Services"
+    "id": "spiritual_1629",
+    "title": "Warren Kinghorn Lecture: The World of Efficiency and the World of Love: Centering Relationships and Stories in Mental Health Care",
+    "description": "",
+    "start": "2025-10-15 06:00:00",
+    "end": "2025-10-15 06:00:00",
+    "location": "200 Ell Hall",
+    "photo_url": "https://spirituallife.northeastern.edu/wp-content/uploads/2025/10/Kinghorn-Lecture-Flyer-4-x-4-in-2.png",
+    "event_type": "Wellness & Spirituality",
+    "event_url": "https://spirituallife.northeastern.edu/event/warren-kinghorn-lecture-the-world-of-efficiency-and-the-world-of-love-centering-relationships-and-stories-in-mental-health-care/",
+    "source": "Spiritual Life"
   },
   {
-    "id": "career_12349",
-    "title": "Husky Trek to Education First",
-    "description": "<p>Are you a student interested in exploring what you can do in a career, both related to and even beyond your major? Do you want to see how your major can lead to a satisfying and successful career w...",
-    "start": "2025-10-21 10:00:00",
-    "end": "2025-10-21 13:30:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events/Programs (Experiential)",
-    "event_url": "https://careers.northeastern.edu/event/husky-trek-to-education-first-2/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12413",
-    "title": "Employer Spotlight &#8211; Sublime Systems 10.21.2025",
-    "description": "<p>Come learn about Sublime, what they do, and how you can secure a co-op there! Resumes will be reviewed in real time and select candidates will be invited for on-the-spot interviews at the event.</p...",
-    "start": "2025-10-21 10:30:00",
-    "end": "2025-10-21 12:30:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Co-op Event",
-    "event_url": "https://careers.northeastern.edu/event/employer-spotlight-sublime-systems-10-21-2025/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12255",
-    "title": "In Person Revising Your Resume Coaching Lab",
-    "description": "<p>You will revise your resume often as you gain experience and pursue new goals. Learn the key principles of resume design and how to tailor resumes strategically for a particular opportunity. &#13;<...",
-    "start": "2025-10-21 12:00:00",
-    "end": "2025-10-21 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/in-person-revising-your-resume-coaching-lab-35/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12256",
-    "title": "Crafting an Effective Cover Letter Coaching Lab",
-    "description": "<p>Cover letters are an important way to highlight your accomplishments to employers and explain why you are an ideal fit for the role that you seek. Learn how to write effective cover letters that wi...",
-    "start": "2025-10-21 12:00:00",
-    "end": "2025-10-21 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/crafting-an-effective-cover-letter-coaching-lab-94/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12387",
-    "title": "CPS Co-op Decode the Interview: A Panel Discussion with Analytics Professionals",
-    "description": "<p>What: Ready to ace your co-op interviews? Join us during our comprehensive panel, featuring current CPS analytics students and analytics industry experts who will share their interview suggestions ...",
-    "start": "2025-10-21 12:00:00",
-    "end": "2025-10-21 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Co-op",
-    "event_url": "https://careers.northeastern.edu/event/cps-co-op-decode-the-interview-a-panel-discussion-with-analytics-professionals/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12324",
-    "title": "LinkedIn Photo Booth",
-    "description": "<p>Need a new headshot? Tired of forcing a friend to take a photo of you in front of a blank wall?&#13;<br />\nIf so, come join us in Curry Student Center for a FREE headshot! &#13;<br />\nThe LinkedIn ...",
-    "start": "2025-10-21 14:30:00",
-    "end": "2025-10-21 16:30:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events / Programs",
-    "event_url": "https://careers.northeastern.edu/event/linkedin-photo-booth-16/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12115",
-    "title": "Pre Law Drop-in Hour",
-    "description": "<p>This is an open hour for pre-law students to come and ask questions about any aspect of preparing for law school.</p>...",
-    "start": "2025-10-21 15:00:00",
-    "end": "2025-10-21 16:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events / Programs",
-    "event_url": "https://careers.northeastern.edu/event/pre-law-drop-in-hour-37/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12409",
-    "title": "PAWsome Connections",
-    "description": "<p>Whether you&#8217;re still perfecting your elevator pitch, practicing information gathering questions, or ready to dive into co-op conversations, this is your chance to practice networking in a sup...",
-    "start": "2025-10-21 15:30:00",
-    "end": "2025-10-21 17:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Co-op",
-    "event_url": "https://careers.northeastern.edu/event/pawsome-connections/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12414",
-    "title": "CPS Co-op: Intro to Academic &amp; Co-op Planning (Undergraduate)",
-    "description": "<p>Join us for an engaging session on navigating your academic plan and how a co-op experience may fit with your plan!&#13;<br />\n &#13;<br />\nIn this workshop, the Academic Advising and Co-op Advisin...",
-    "start": "2025-10-21 16:00:00",
-    "end": "2025-10-21 17:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Co-op",
-    "event_url": "https://careers.northeastern.edu/event/cps-co-op-intro-to-academic-co-op-planning-undergraduate/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12350",
-    "title": "Career Studio on the Go with Career Design",
-    "description": "<p>Curry Student Center, Campus Crossroads (next to the bookstore and market) &#13;<br />\nMonday-Thursday, 6:00-8:00 PM &#13;<br />\nNeed quick career advice? Career Studio On-the-Go brings personalize...",
-    "start": "2025-10-21 18:00:00",
-    "end": "2025-10-21 20:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events / Programs",
-    "event_url": "https://careers.northeastern.edu/event/career-studio-on-the-go-with-career-design-72/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12116",
-    "title": "In Person Crafting an Effective Cover Letter Coaching Lab",
-    "description": "<p>Cover letters are an important way to highlight your accomplishments to employers and explain why you are an ideal fit for the role that you seek. Learn how to write effective cover letters that wi...",
-    "start": "2025-10-22 12:00:00",
-    "end": "2025-10-22 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/in-person-crafting-an-effective-cover-letter-coaching-lab-7/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12177",
-    "title": "International Student Job Search Coaching Lab",
-    "description": "<p>Learn about useful international student-specific resources and strategies that you can apply to your job search. Ask questions and talk about your own job search challenges with others and conside...",
-    "start": "2025-10-22 12:00:00",
-    "end": "2025-10-22 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/international-student-job-search-coaching-lab-44/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12178",
-    "title": "DMSB Undergraduate Co-op Career Fair",
-    "description": "<p>Join us at the&#13;<br />\nDMSB Co-op Career Fair&#13;<br />\nfor Undergraduate Business students&#13;<br />\n&#13;<br />\nWednesday, October 22, 20251PM &#8211; 3PMCurry Student Center Ballroom&#13;<b...",
-    "start": "2025-10-22 13:00:00",
-    "end": "2025-10-22 15:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Co-op",
-    "event_url": "https://careers.northeastern.edu/event/dmsb-undergraduate-co-op-career-fair-3/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12316",
-    "title": "CPS Co-op: Evaluating Co-op Opportunities",
-    "description": "<p>So, you have found the opportunity, aced the interview, and received an offer, but now what? In this workshop, co-op advisors will discuss the steps needed to assess whether a co-op offer is both a...",
-    "start": "2025-10-22 15:00:00",
-    "end": "2025-10-22 16:30:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Co-op",
-    "event_url": "https://careers.northeastern.edu/event/cps-co-op-evaluating-co-op-opportunities-3/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12179",
-    "title": "Networking and Professional Branding Through LinkedIn Coaching Lab",
-    "description": "<p>Most job opportunities come through relationships, not applying indiscriminately online. Networking in person, on social media, and via other platforms is vital. Through this coaching lab, you will...",
-    "start": "2025-10-22 17:00:00",
-    "end": "2025-10-22 18:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/networking-and-professional-branding-through-linkedin-coaching-lab-24/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12351",
-    "title": "Career Studio on the Go with Career Design",
-    "description": "<p>Curry Student Center, Campus Crossroads (next to the bookstore and market) &#13;<br />\nMonday-Thursday, 6:00-8:00 PM &#13;<br />\nNeed quick career advice? Career Studio On-the-Go brings personalize...",
-    "start": "2025-10-22 18:00:00",
-    "end": "2025-10-22 20:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events / Programs",
-    "event_url": "https://careers.northeastern.edu/event/career-studio-on-the-go-with-career-design-73/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12180",
-    "title": "In Person Networking and Professional Branding Through LinkedIn Coaching Lab",
-    "description": "<p>Most job opportunities come through relationships, not applying indiscriminately online. Networking in person, on social media, and via other platforms is vital. Through this coaching lab, you will...",
-    "start": "2025-10-23 12:00:00",
-    "end": "2025-10-23 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/in-person-networking-and-professional-branding-through-linkedin-coaching-lab-8/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12181",
-    "title": "Revising Your Resume Coaching Lab",
-    "description": "<p>You will revise your resume often as you gain experience and pursue new goals. Learn the key principles of resume design and how to tailor resumes strategically for a particular opportunity. &#13;<...",
-    "start": "2025-10-23 12:00:00",
-    "end": "2025-10-23 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/revising-your-resume-coaching-lab-332/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12117",
-    "title": "Global In Vitro Diagnostics (IVD) and Medical Device Regulatory Modernization Efforts",
-    "description": "<p>This lecture examines global regulatory modernization efforts over the past decade that have significantly impacted medical devices and in vitro diagnostic (IVD) devices internationally. The sessio...",
-    "start": "2025-10-23 13:00:00",
-    "end": "2025-10-23 14:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Connection Session",
-    "event_url": "https://careers.northeastern.edu/event/global-in-vitro-diagnostics-ivd-and-medical-device-regulatory-modernization-efforts/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12388",
-    "title": "DMSB International Student Support Workshop",
-    "description": "<p>This workshop is designed for international students in D&#8217;Amore-McKim who are currently searching for a Spring 2026 co-op. You can be at any point in your co-op search (or acceptance) to atte...",
-    "start": "2025-10-23 16:00:00",
-    "end": "2025-10-23 17:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Co-op",
-    "event_url": "https://careers.northeastern.edu/event/dmsb-international-student-support-workshop-11/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12182",
-    "title": "Crafting an Effective Cover Letter Coaching Lab",
-    "description": "<p>Cover letters are an important way to highlight your accomplishments to employers and explain why you are an ideal fit for the role that you seek. Learn how to write effective cover letters that wi...",
-    "start": "2025-10-23 17:00:00",
-    "end": "2025-10-23 18:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/crafting-an-effective-cover-letter-coaching-lab-81/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12352",
-    "title": "Career Studio on the Go with Career Design",
-    "description": "<p>Curry Student Center, Campus Crossroads (next to the bookstore and market) &#13;<br />\nMonday-Thursday, 6:00-8:00 PM &#13;<br />\nNeed quick career advice? Career Studio On-the-Go brings personalize...",
-    "start": "2025-10-23 18:00:00",
-    "end": "2025-10-23 20:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events / Programs",
-    "event_url": "https://careers.northeastern.edu/event/career-studio-on-the-go-with-career-design-74/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12183",
-    "title": "Networking and Professional Branding Through LinkedIn Coaching Lab",
-    "description": "<p>Most job opportunities come through relationships, not applying indiscriminately online. Networking in person, on social media, and via other platforms is vital. Through this coaching lab, you will...",
-    "start": "2025-10-24 12:00:00",
-    "end": "2025-10-24 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/networking-and-professional-branding-through-linkedin-coaching-lab-25/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12257",
-    "title": "Interviewing with Confidence Coaching Lab",
-    "description": "<p>Learn the best practices in interview preparation and mindset along with strategies to highlight your strengths so you can tell your story with confidence.&#13;<br />\nThis session is part of our co...",
-    "start": "2025-10-27 12:00:00",
-    "end": "2025-10-27 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/interviewing-with-confidence-coaching-lab-289/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12258",
-    "title": "Revising Your Resume Coaching Lab",
-    "description": "<p>You will revise your resume often as you gain experience and pursue new goals. Learn the key principles of resume design and how to tailor resumes strategically for a particular opportunity. &#13;<...",
-    "start": "2025-10-27 17:00:00",
-    "end": "2025-10-27 18:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/revising-your-resume-coaching-lab-346/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12353",
-    "title": "Career Studio on the Go with Career Design",
-    "description": "<p>Curry Student Center, Campus Crossroads (next to the bookstore and market) &#13;<br />\nMonday-Thursday, 6:00-8:00 PM &#13;<br />\nNeed quick career advice? Career Studio On-the-Go brings personalize...",
-    "start": "2025-10-27 18:00:00",
-    "end": "2025-10-27 20:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events / Programs",
-    "event_url": "https://careers.northeastern.edu/event/career-studio-on-the-go-with-career-design-75/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12259",
-    "title": "In Person Revising Your Resume Coaching Lab",
-    "description": "<p>You will revise your resume often as you gain experience and pursue new goals. Learn the key principles of resume design and how to tailor resumes strategically for a particular opportunity. &#13;<...",
-    "start": "2025-10-28 12:00:00",
-    "end": "2025-10-28 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/in-person-revising-your-resume-coaching-lab-36/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12260",
-    "title": "Crafting an Effective Cover Letter Coaching Lab",
-    "description": "<p>Cover letters are an important way to highlight your accomplishments to employers and explain why you are an ideal fit for the role that you seek. Learn how to write effective cover letters that wi...",
-    "start": "2025-10-28 12:00:00",
-    "end": "2025-10-28 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/crafting-an-effective-cover-letter-coaching-lab-95/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12118",
-    "title": "Pre Law Drop-in Hour",
-    "description": "<p>This is an open hour for pre-law students to come and ask questions about any aspect of preparing for law school.</p>...",
-    "start": "2025-10-28 15:00:00",
-    "end": "2025-10-28 16:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events / Programs",
-    "event_url": "https://careers.northeastern.edu/event/pre-law-drop-in-hour-38/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12354",
-    "title": "Career Studio on the Go with Career Design",
-    "description": "<p>Curry Student Center, Campus Crossroads (next to the bookstore and market) &#13;<br />\nMonday-Thursday, 6:00-8:00 PM &#13;<br />\nNeed quick career advice? Career Studio On-the-Go brings personalize...",
-    "start": "2025-10-28 18:00:00",
-    "end": "2025-10-28 20:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events / Programs",
-    "event_url": "https://careers.northeastern.edu/event/career-studio-on-the-go-with-career-design-76/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12119",
-    "title": "In Person Crafting an Effective Cover Letter Coaching Lab",
-    "description": "<p>Cover letters are an important way to highlight your accomplishments to employers and explain why you are an ideal fit for the role that you seek. Learn how to write effective cover letters that wi...",
-    "start": "2025-10-29 12:00:00",
-    "end": "2025-10-29 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/in-person-crafting-an-effective-cover-letter-coaching-lab-8/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12184",
-    "title": "International Student Job Search Coaching Lab",
-    "description": "<p>Learn about useful international student-specific resources and strategies that you can apply to your job search. Ask questions and talk about your own job search challenges with others and conside...",
-    "start": "2025-10-29 12:00:00",
-    "end": "2025-10-29 13:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/international-student-job-search-coaching-lab-45/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12329",
-    "title": "CPS Co-op Inspire: Conversations that Launch Careers",
-    "description": "<p>Elevate your career journey by learning how to conduct informational interviews! Craft meaningful questions, gain valuable insights, and shape your path. &#13;<br />\nIn this workshop, you will deve...",
-    "start": "2025-10-29 15:00:00",
-    "end": "2025-10-29 16:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Co-op",
-    "event_url": "https://careers.northeastern.edu/event/cps-co-op-inspire-conversations-that-launch-careers/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12185",
-    "title": "Networking and Professional Branding Through LinkedIn Coaching Lab",
-    "description": "<p>Most job opportunities come through relationships, not applying indiscriminately online. Networking in person, on social media, and via other platforms is vital. Through this coaching lab, you will...",
-    "start": "2025-10-29 17:00:00",
-    "end": "2025-10-29 18:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Coaching Lab",
-    "event_url": "https://careers.northeastern.edu/event/networking-and-professional-branding-through-linkedin-coaching-lab-26/",
-    "source": "Career Services"
-  },
-  {
-    "id": "career_12355",
-    "title": "Career Studio on the Go with Career Design",
-    "description": "<p>Curry Student Center, Campus Crossroads (next to the bookstore and market) &#13;<br />\nMonday-Thursday, 6:00-8:00 PM &#13;<br />\nNeed quick career advice? Career Studio On-the-Go brings personalize...",
-    "start": "2025-10-29 18:00:00",
-    "end": "2025-10-29 20:00:00",
-    "location": "Check event page",
-    "photo_url": "",
-    "event_type": "Career Design - Events / Programs",
-    "event_url": "https://careers.northeastern.edu/event/career-studio-on-the-go-with-career-design-77/",
-    "source": "Career Services"
+    "id": "spiritual_10005424",
+    "title": "Circle of Life",
+    "description": "",
+    "start": "2025-10-17 14:00:00",
+    "end": "2025-10-17 15:00:00",
+    "location": "200 Ell Hall",
+    "photo_url": "https://spirituallife.northeastern.edu/wp-content/uploads/2025/09/4x4-Circle-Of-Life.png",
+    "event_type": "Wellness & Spirituality",
+    "event_url": "https://spirituallife.northeastern.edu/event/circle-of-life/2025-10-17/",
+    "source": "Spiritual Life"
   }
 ]
